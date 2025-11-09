@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Leche Semidescremada",
+    "category": "Lácteos",
+    "price": 18
+  },
+  {
+    "name": "Pan Integral",
+    "category": "Panadería",
+    "price": 14
+  },
+  {
+    "name": "Chocolates Surtidos",
+    "category": "Snacks",
+    "price": 45
+  }
+]

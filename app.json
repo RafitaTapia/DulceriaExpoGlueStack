@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "DulceriaExpoGlueStack",
+    "slug": "dulceria-expo-gluestack",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./src/assets/icons/app-icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./src/assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#fff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/icons/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "extra": {
+      "FIREBASE_API_KEY": "${FIREBASE_API_KEY}",
+      "FIREBASE_AUTH_DOMAIN": "${FIREBASE_AUTH_DOMAIN}",
+      "FIREBASE_PROJECT_ID": "${FIREBASE_PROJECT_ID}",
+      "FIREBASE_STORAGE_BUCKET": "${FIREBASE_STORAGE_BUCKET}",
+      "FIREBASE_MESSAGING_SENDER_ID": "${FIREBASE_MESSAGING_SENDER_ID}",
+      "FIREBASE_APP_ID": "${FIREBASE_APP_ID}",
+      "STRIPE_PUBLIC_KEY": "${STRIPE_PUBLIC_KEY}",
+      "API_URL": "${API_URL}"
+    },
+    "sdkVersion": "51.0.0"
+  }
+}

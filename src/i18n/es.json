@@ -1,0 +1,18 @@
+{
+  "login": {
+    "title": "Acceso",
+    "email": "Correo electrónico",
+    "pass": "Contraseña",
+    "login": "Iniciar sesión",
+    "use_biometric": "Usar biometría",
+    "no_biometry": "Biometría no disponible",
+    "biometric_prompt": "Autenticación biométrica"
+  },
+  "home": {
+    "welcome": "Bienvenido a Dulcería & Abarrotes"
+  },
+  "cart": {
+    "title": "Carrito",
+    "remove": "Eliminar"
+  }
+}

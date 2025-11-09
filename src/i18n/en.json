@@ -1,0 +1,18 @@
+{
+  "login": {
+    "title": "Login",
+    "email": "Email",
+    "pass": "Password",
+    "login": "Sign in",
+    "use_biometric": "Use biometric",
+    "no_biometry": "Biometry not available",
+    "biometric_prompt": "Biometric authentication"
+  },
+  "home": {
+    "welcome": "Welcome to Sweets & Groceries"
+  },
+  "cart": {
+    "title": "Cart",
+    "remove": "Remove"
+  }
+}
